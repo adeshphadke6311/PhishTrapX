@@ -1,0 +1,62 @@
+# =========================
+# ANDROID
+# =========================
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# VIRTUAL ENV
+# =========================
+venv/
+env/
+
+# =========================
+# ENV VARIABLES (IMPORTANT)
+# =========================
+.env
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# DATASETS (LARGE FILES)
+# =========================
+datasets/
+*.csv
+
+# =========================
+# ML MODELS (LARGE)
+# =========================
+ml/model/
+
+# =========================
+# PLAYWRIGHT
+# =========================
+.playwright/
+
+# =========================
+# OS FILES
+# =========================
+Thumbs.db

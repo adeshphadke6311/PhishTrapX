@@ -1,0 +1,38 @@
+fastapi
+uvicorn
+httpx
+pydantic
+python-dotenv
+pymongo
+passlib[bcrypt]
+pyjwt
+bcrypt
+dnspython
+tldextract
+
+# ML / Model
+xgboost
+scikit-learn
+numpy
+pandas
+
+# Screenshot Engine
+playwright
+
+# WHOIS
+python-whois
+
+# CORS & Networking
+anyio
+h11
+requests
+aiohttp
+
+# For BSON conversion Mongo ObjectId
+pymongo[srv]
+
+# Geolocation
+geoip2
+
+# async SSL
+pyOpenSSL
